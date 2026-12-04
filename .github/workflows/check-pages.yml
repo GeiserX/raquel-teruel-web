@@ -1,0 +1,34 @@
+name: Check Pages
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  check-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the analytics script on each page
+        run: |
+          python3 - <<'PYTHON'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class Analytics(HTMLParser):
+              count = 0
+
+              def handle_starttag(self, tag, attributes):
+                  attrs = dict(attributes)
+                  if tag == 'script' and attrs.get('src') == 'https://umami.geiser.cloud/script.js':
+                      assert attrs.get('data-domains') == 'rachel.geiser.cloud'
+                      assert attrs.get('data-website-id')
+                      assert 'defer' in attrs
+                      self.count += 1
+
+          for page in Path('.').rglob('*.html'):
+              parser = Analytics()
+              parser.feed(page.read_text(encoding='utf-8'))
+              assert parser.count == 1, f'{page}: expected one Umami tracker'
+          PYTHON
