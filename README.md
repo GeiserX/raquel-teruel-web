@@ -3,7 +3,7 @@
 The website of Raquel Teruel, a Spanish teacher (ELE) and official DELE examiner.
 
 - Test address: https://rachel.geiser.cloud
-- Plain static HTML and CSS, served by GitHub Pages from `main`. No build step, no cookies, no trackers and no requests to other sites.
+- Plain static HTML and CSS, served by GitHub Pages from `main`. There is no build step. Self-hosted Umami counts visits without cookies.
 - English lives at `index.html`, Spanish at `es/index.html`. The legal page is `legal.html` / `es/legal.html`.
 
 ## Test phase
