@@ -28,15 +28,12 @@ Once she picks, the chosen design moves to the root and the other two are delete
 
 To change a text or a price, edit the HTML and push to `main`. The site updates in about a minute. Prices appear once per language page: change both `index.html` and `es/index.html`.
 
-## Apoya este proyecto
+## Herramientas y descuentos útiles
 
-Algunos enlaces de abajo son enlaces de referido: usarlos apoya este proyecto sin coste extra para ti.
+Si quieres alojar una web pequeña como esta en tu propio servidor, esto te puede servir:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): hasta un 20 % de descuento en tu primer plan de 12 meses o más.
-- [Railway](https://railway.com?referralCode=QfZlHJ): 20 $ de crédito al pasar a un plan de pago.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — un servidor privado para alojar tu web con tu propio dominio; hasta un 20 % de descuento en tu primer plan de 12 meses o más (código `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — otro proyecto del mismo autor: un panel autoalojado que pone a trabajar el hardware que tienes parado en casa.
+- Más herramientas y descuentos de los proyectos de GeiserX: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-Todas las ofertas de afiliado y las formas de apoyar a GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes. Lo que gana depende de tu país, tu proveedor de internet y tu hardware. Sus enlaces de registro son enlaces de referido que también apoyan estos proyectos.
-
-Una estrella en GitHub ayuda a que otras personas encuentren el proyecto. También puedes apoyar el trabajo en [GitHub Sponsors](https://github.com/sponsors/geiserx) o [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Algunos enlaces anteriores pueden ser enlaces de afiliado: si los usas, el autor puede recibir una pequeña comisión sin coste extra para ti, lo que ayuda a mantener este proyecto. Apoyo directo: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
